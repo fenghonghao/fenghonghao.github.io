@@ -3,9 +3,7 @@ github_users:
 
 repo_description_lines_max: 2
 
-github_repos:
-  - fenghonghao/local_agent
-  - fenghonghao/xiaoneisai-nromal
-  - fenghonghao/dblpBrowser
-  - fenghonghao/feishu-dashboard-markdown-plugin
-  - fenghonghao/HWNumRecog
+# Featured repositories are intentionally left empty for now.
+# To showcase specific repos on the /repositories page, add them here, e.g.:
+# github_repos:
+#   - owner/repo
