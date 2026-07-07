@@ -28,6 +28,6 @@ latest_posts:
 
 I am an undergraduate student at the School of Computer Science and Engineering, [South China University of Technology (SCUT)](https://www.scut.edu.cn/en/).
 
-My interests lie in machine learning systems — in particular, efficient inference and serving of large language models. I also enjoy competitive programming and building tools that make everyday workflows faster.
+My interests lie in ai safety, continual learning and inference acceleration. I also enjoy competitive programming and building tools that make everyday workflows faster.
 
 The best way to reach me is via email: `cs202430450574@mail.scut.edu.cn`. You can also find my projects on [GitHub](https://github.com/fenghonghao).
