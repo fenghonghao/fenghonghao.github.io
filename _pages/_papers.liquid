@@ -1,0 +1,16 @@
+<link rel="stylesheet" href="{{ '/assets/css/profile-papers.css' | relative_url }}">
+<div class="publications profile-papers">
+  {% capture papers %}
+    {% if page.permalink == '/' %}
+      {% bibliography --file profile.bib --group_by none --query @*[selected=true]* %}
+    {% else %}
+      {% bibliography --file profile.bib --group_by none %}
+    {% endif %}
+  {% endcapture %}
+  {% comment %}The theme gives all website links the same label.{% endcomment %}
+  {{
+    papers
+    | regex_replace: '(<a href="https://www[.]alphaxiv[.]org/[^"]+"[^>]*>)Website</a>', '\1alphaXiv</a>'
+    | replace: 'alt="ptap.png"', 'alt="P-TAP compares the same prompts with and without test-time learning."'
+  }}
+</div>

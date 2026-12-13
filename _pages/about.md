@@ -10,7 +10,6 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Guangzhou, China</p>
-    <p>cs202430450574@mail.scut.edu.cn</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -28,6 +27,14 @@ latest_posts:
 
 I am an undergraduate student at the School of Computer Science and Engineering, [South China University of Technology (SCUT)](https://www.scut.edu.cn/en/).
 
-My interests lie in ai safety, continual learning and inference acceleration. I also enjoy competitive programming and building tools that make everyday workflows faster.
+My interests lie in AI safety, continual learning and inference acceleration. I also enjoy competitive programming and building tools that make everyday workflows faster.
 
-The best way to reach me is via email: `cs202430450574@mail.scut.edu.cn`. You can also find my projects on [GitHub](https://github.com/fenghonghao).
+The best way to reach me is via email: [{{ site.data.socials.email }}](mailto:{{ site.data.socials.email }}). You can also find my projects on [GitHub](https://github.com/fenghonghao).
+
+<h2 id="publications" class="profile-heading">Selected Publications</h2>
+{% include_relative _papers.liquid %}
+
+<h2 id="awards" class="profile-heading">Honors &amp; Awards</h2>
+{% include_relative _awards.liquid %}
+
+<script defer src="{{ '/assets/js/profile-nav.js' | relative_url }}"></script>
